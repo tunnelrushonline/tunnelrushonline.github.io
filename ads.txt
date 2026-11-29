@@ -2,7 +2,6 @@ wgplayer.com, WGA5631618432, DIRECT
 #WG ADX
 google.com, pub-4529402052683454, RESELLER, f08c47fec0942fa0
 
-#test12
 # WGMedia.net
 Media.net, 8CUH9L1I2, Direct
 
@@ -103,7 +102,6 @@ smartadserver.com, 4074, DIRECT
 sharethrough.com, 4399-OB, RESELLER, d53b998a7bd4ecd2
 
 
-
 # WGSharethrough
 sharethrough.com, 3k2BIUSG, DIRECT, d53b998a7bd4ecd2
 pubmatic.com, 156557, RESELLER
@@ -150,12 +148,4 @@ video.unrulymedia.com, 533898005, RESELLER
 dauup.com, 34141, RESELLER
 thebrave.io, 1234746, RESELLER, c25b2154543746ac
 toponad.com, 16719c20554a4f, RESELLER, 1d49fe424a1a456d
-<<<<<<< HEAD
 sharethrough.com, OAW69Fon, RESELLER, d53b998a7bd4ecd2
-smartadserver.com, 4399-OB, RESELLER, 060d053dcf45cbf3
-smartadserver.com, 4399, RESELLER, 060d053dcf45cbf3
-sharethrough.com, 4399, RESELLER, 060d053dcf45cbf3
-sharethrough.com,  4399-OB, RESELLER, 060d053dcf45cbf3
-=======
-sharethrough.com, OAW69Fon, RESELLER, d53b998a7bd4ecd2
->>>>>>> 858da3d29ee7d71e9c4bfa7209569c96712845a4
